@@ -1,5 +1,5 @@
-const V = 'vss-admin-396d7a7293';
-const SHELL = ['./', 'index.html', 'app.js', 'theme.js', 'theme.css', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'fonts/dm-sans-400.woff2', 'fonts/dm-sans-700.woff2', 'fonts/fraunces-400i.woff2', 'fonts/fraunces-600i.woff2'];
+const V = 'vss-admin-b21f64be0c';
+const SHELL = ['./', 'index.html', 'app.js', 'theme.js', 'theme.css', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'logo.png', 'fonts/dm-sans-400.woff2', 'fonts/dm-sans-700.woff2', 'fonts/fraunces-400i.woff2', 'fonts/fraunces-600i.woff2'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => c.addAll(SHELL.map(u => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting())); });
 // Only this app's old caches go: other apps on the same site (the other brand, the owner app) keep theirs.
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V && k.replace(/[^-]+$/, '') === V.replace(/[^-]+$/, '')).map(k => caches.delete(k)))).then(() => self.clients.claim())); });

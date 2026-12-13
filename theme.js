@@ -1,9 +1,9 @@
 window.THEME = {
  "id": "vss",
  "colors": {
-  "accent": "#2f5873",
-  "tide": "#3e6f8e",
-  "now": "#c9706a"
+  "accent": "#2f5d79",
+  "tide": "#3f7493",
+  "now": "#c2667f"
  },
  "strings": {
   "en": {

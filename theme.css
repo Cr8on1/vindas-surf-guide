@@ -1,14 +1,15 @@
 /* Vindas Surf School theme, from the Vindas Surf Report redesign: an earthy, artsy surf-zine look. Warm sand with a light
    paper grain, deep sea blue, the school's hot pink softened to dusty rose and its green to a dark palm, soft Fraunces
-   italic headings over clean DM Sans. Header logo: a drawn sea-and-sun badge (logo.svg), not the school's own logo.
+   italic headings over clean DM Sans. Header logo: the school's own Miss Waves badge (logo.png); its hot pink and bright sky blue are
+   pulled into the palette only as muted dusty pink and a soft sea blue, so the badge is the one loud thing on the page.
    Rating colours stay the core's, same as every brand. */
 @font-face{font-family:"Fraunces";font-style:italic;font-weight:400;font-display:swap;src:url(fonts/fraunces-400i.woff2) format("woff2")}
 @font-face{font-family:"Fraunces";font-style:italic;font-weight:600;font-display:swap;src:url(fonts/fraunces-600i.woff2) format("woff2")}
 @font-face{font-family:"DM Sans";font-weight:400;font-display:swap;src:url(fonts/dm-sans-400.woff2) format("woff2")}
 @font-face{font-family:"DM Sans";font-weight:700;font-display:swap;src:url(fonts/dm-sans-700.woff2) format("woff2")}
 :root{--bg:light-dark(#f3ece0,#141b20);--card:light-dark(#fbf7f0,#1c252b);--ink:light-dark(#2a2622,#efe6d8);--mute:light-dark(#7a7064,#a59c90);--line:light-dark(#e2d8c8,#2c373e);
-  --accent:light-dark(#2f5873,#8fb3c4);--accent2:#c9706a;--on-accent:#fbf7f0;--sea:#2f5873;--sea2:#3e6f8e;--sky:#8fb3c4;--coral:#c9706a;--palm:#3f5a45;
-  --hdr-bg:transparent;--hdr-ink:var(--ink);--hero-bg:#2f5873;--hero-ink:#f3ece0;--book-bg:#3f5a45;--book-ink:#f3ece0;
+  --accent:light-dark(#2f5d79,#93bdd2);--accent2:#c2667f;--on-accent:#fbf7f0;--sea:#2f5d79;--sea2:#3f7493;--sky:#93bdd2;--coral:#c2667f;--palm:#3f5a45;
+  --hdr-bg:transparent;--hdr-ink:var(--ink);--hero-bg:#2f5d79;--hero-ink:#f3ece0;--book-bg:#3f5a45;--book-ink:#f3ece0;
   --head:"Fraunces",Georgia,serif;--body:"DM Sans",system-ui,sans-serif}
 body{line-height:1.55;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .4 0 0 0 0 .33 0 0 0 0 .25 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
 h1,h2,h3{font-family:var(--head);font-style:italic;font-weight:600;line-height:1.08}
@@ -16,31 +17,31 @@ h1,h2,h3{font-family:var(--head);font-style:italic;font-weight:600;line-height:1
 /* Header: on the sand itself, the sea-and-sun badge, a wavy line under it, quiet pill switches. */
 header{position:relative;padding-bottom:18px}
 header::after{content:"";position:absolute;left:16px;right:16px;bottom:4px;height:10px;opacity:.8;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='10'%3E%3Cpath d='M0 5 Q10 0 20 5 T40 5' fill='none' stroke='%233e6f8e' stroke-width='1.5'/%3E%3C/svg%3E") repeat-x center/40px 10px}
-header .logo{width:48px;height:48px}
-header h1{font-size:26px;white-space:nowrap}
+header .logo{width:56px;height:56px;filter:drop-shadow(0 2px 3px #2a262226)}header .logo img{width:100%;height:100%;display:block}
+header h1{font-size:24px;white-space:nowrap}
 header .tt span{color:var(--mute);opacity:1;font-size:14px;margin-top:5px;white-space:nowrap}
 header .togs{flex-direction:column;gap:6px;align-self:center}
 header .tog{border:1px solid var(--line);background:var(--card);opacity:1}
 header .tog button{position:relative;color:var(--mute);min-height:26px;padding:0 8px;font-size:11px;border-radius:999px}
 header .tog button::after{content:"";position:absolute;left:0;right:0;top:-8px;bottom:-4px}header .tog + .tog button::after{top:-4px;bottom:-8px}
 header .tog button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-@media (max-width:374px){header h1{font-size:22px}header .logo{width:40px;height:40px}}
+@media (max-width:374px){header h1{font-size:20px}header .logo{width:46px;height:46px}}
 
 /* Section titles: italic serif with a dusty-rose wave running out to the edge. */
 .sec{font-size:26px;color:var(--ink);border-left:0;padding-left:0;margin:26px 0 10px;display:flex;align-items:baseline;gap:10px}
-.sec::after{content:"";flex:1;height:10px;opacity:.7;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='10'%3E%3Cpath d='M0 5 Q10 0 20 5 T40 5' fill='none' stroke='%23c9706a' stroke-width='1.4'/%3E%3C/svg%3E") repeat-x center/40px 10px}
+.sec::after{content:"";flex:1;height:10px;opacity:.7;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='10'%3E%3Cpath d='M0 5 Q10 0 20 5 T40 5' fill='none' stroke='%23c2667f' stroke-width='1.4'/%3E%3C/svg%3E") repeat-x center/40px 10px}
 h3.sec{font-size:20px!important;color:var(--mute)}
 
 /* Report cards: deep sea blue, a dusty-rose sun and layered line-drawn waves along the bottom. */
 .card{border-radius:18px}
 .hero{border-radius:24px;padding-bottom:64px}
 .hero::before{content:"";position:absolute;right:22px;top:112px;width:58px;height:58px;border-radius:50%;background:var(--coral);opacity:.9}
-.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:70px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 70' preserveAspectRatio='none'%3E%3Cpath d='M0 30 Q25 14 50 30 T100 30 T150 30 T200 30 T250 30 T300 30 T350 30 T400 30 V70 H0Z' fill='%233e6f8e'/%3E%3Cpath d='M0 44 Q25 30 50 44 T100 44 T150 44 T200 44 T250 44 T300 44 T350 44 T400 44 V70 H0Z' fill='%23527f9a'/%3E%3Cpath d='M0 56 Q25 46 50 56 T100 56 T150 56 T200 56 T250 56 T300 56 T350 56 T400 56' fill='none' stroke='%23efe6d8' stroke-width='1.5' opacity='.7'/%3E%3C/svg%3E") no-repeat bottom/100% 100%}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:70px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 70' preserveAspectRatio='none'%3E%3Cpath d='M0 30 Q25 14 50 30 T100 30 T150 30 T200 30 T250 30 T300 30 T350 30 T400 30 V70 H0Z' fill='%233f7493'/%3E%3Cpath d='M0 44 Q25 30 50 44 T100 44 T150 44 T200 44 T250 44 T300 44 T350 44 T400 44 V70 H0Z' fill='%23548aa6'/%3E%3Cpath d='M0 56 Q25 46 50 56 T100 56 T150 56 T200 56 T250 56 T300 56 T350 56 T400 56' fill='none' stroke='%23efe6d8' stroke-width='1.5' opacity='.7'/%3E%3C/svg%3E") no-repeat bottom/100% 100%}
 .hero h2{font-size:34px}
 .hero .big{letter-spacing:-.02em}
 .hero .big small{font-family:var(--head);font-style:italic;font-weight:400;font-size:24px}
 .hero .row b{font-family:var(--head);font-style:italic;font-weight:400;font-size:14px;opacity:.78}
-.hero .lvltag{color:#f3c9b8}
+.hero .lvltag{color:#f4c6d2}
 
 /* Lists, labels and buttons. */
 .list{border-radius:18px}
@@ -68,4 +69,4 @@ h3.sec{font-size:20px!important;color:var(--mute)}
 nav.tabs a[aria-current=page]{color:var(--ink)}
 nav.tabs a[aria-current=page] svg{color:var(--coral)}
 
-@supports not (color: light-dark(#000, #fff)) { :root { --bg:#f3f6fb;--card:#fff;--ink:#0d1020;--mute:#5a6275;--line:#e0e6f0;--watch:#4f6277;--bg:#f3ece0;--card:#fbf7f0;--ink:#2a2622;--mute:#7a7064;--line:#e2d8c8;--accent:#2f5873 } @media (prefers-color-scheme: dark) { :root { --bg:#0b0e18;--card:#151b2c;--ink:#eef2fa;--mute:#9aa6bf;--line:#252e46;--watch:#9fb2c6;--bg:#141b20;--card:#1c252b;--ink:#efe6d8;--mute:#a59c90;--line:#2c373e;--accent:#8fb3c4 } } }
+@supports not (color: light-dark(#000, #fff)) { :root { --bg:#f3f6fb;--card:#fff;--ink:#0d1020;--mute:#5a6275;--line:#e0e6f0;--watch:#4f6277;--bg:#f3ece0;--card:#fbf7f0;--ink:#2a2622;--mute:#7a7064;--line:#e2d8c8;--accent:#2f5d79 } @media (prefers-color-scheme: dark) { :root { --bg:#0b0e18;--card:#151b2c;--ink:#eef2fa;--mute:#9aa6bf;--line:#252e46;--watch:#9fb2c6;--bg:#141b20;--card:#1c252b;--ink:#efe6d8;--mute:#a59c90;--line:#2c373e;--accent:#93bdd2 } } }
