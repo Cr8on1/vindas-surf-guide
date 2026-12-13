@@ -9,7 +9,7 @@
 @font-face{font-family:"DM Sans";font-weight:700;font-display:swap;src:url(fonts/dm-sans-700.woff2) format("woff2")}
 :root{--bg:light-dark(#f3ece0,#141b20);--card:light-dark(#fbf7f0,#1c252b);--ink:light-dark(#2a2622,#efe6d8);--mute:light-dark(#7a7064,#a59c90);--line:light-dark(#e2d8c8,#2c373e);
   --accent:light-dark(#2f5d79,#93bdd2);--accent2:#c2667f;--on-accent:#fbf7f0;--sea:#2f5d79;--sea2:#3f7493;--sky:#93bdd2;--coral:#c2667f;--palm:#3f5a45;
-  --hdr-bg:transparent;--hdr-ink:var(--ink);--hero-bg:#2f5d79;--hero-ink:#f3ece0;--book-bg:#3f5a45;--book-ink:#f3ece0;
+  --hdr-bg:transparent;--hdr-ink:var(--ink);--hero-bg:#2f5d79;--hero-ink:#f3ece0;--book-bg:#2f5d79;--book-ink:#f3ece0;
   --head:"Fraunces",Georgia,serif;--body:"DM Sans",system-ui,sans-serif}
 body{line-height:1.55;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .4 0 0 0 0 .33 0 0 0 0 .25 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
 h1,h2,h3{font-family:var(--head);font-style:italic;font-weight:600;line-height:1.08}
@@ -59,7 +59,7 @@ h3.sec{font-size:20px!important;color:var(--mute)}
 .kv{border-radius:16px}
 .kv b{font-family:var(--head);font-style:italic;font-weight:400;font-size:14px}
 
-/* School card on the News tab: dark palm green with a faint ring, WhatsApp button in dusty rose. */
+/* School card on the News tab: the same sea blue as the report cards, with a faint ring, WhatsApp button in dusty rose. */
 .book{border-radius:24px;padding:20px 18px}
 .book::after{content:"";position:absolute;right:-30px;bottom:-30px;width:130px;height:130px;border-radius:50%;border:2px solid #f3ece055}
 .book h3{font-size:28px}
