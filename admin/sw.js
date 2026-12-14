@@ -1,4 +1,4 @@
-const V = 'vss-admin-b9e7db4639';
+const V = 'vss-admin-a1254fde13';
 const SHELL = ['./', 'index.html', 'app.js', 'theme.js', 'theme.css', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'logo.png', 'fonts/dm-sans-400.woff2', 'fonts/dm-sans-700.woff2', 'fonts/fraunces-400i.woff2', 'fonts/fraunces-600i.woff2'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => c.addAll(SHELL.map(u => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting())); });
 // Only this app's old caches go: other apps on the same site (the other brand, the owner app) keep theirs.
