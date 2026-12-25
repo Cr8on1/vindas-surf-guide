@@ -52,4 +52,4 @@ window.THEME = {
  "movedTo": "https://vindas-surf-guide.pages.dev/",
  "share": "https://vindas-surf-guide.pages.dev/"
 };
-// vss-4e0c0fb673
+// vss-93b7a5f4ad
