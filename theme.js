@@ -49,6 +49,7 @@ window.THEME = {
  },
  "promoUrl": "https://vindas-promo.pages.dev/promo.json",
  "mapBase": "https://cr8on1.github.io/surf-map/",
- "share": "https://cr8on1.github.io/vindas-surf-guide/"
+ "movedTo": "https://vindas-surf-guide.pages.dev/",
+ "share": "https://vindas-surf-guide.pages.dev/"
 };
-// vss-85a142e324
+// vss-4e0c0fb673
