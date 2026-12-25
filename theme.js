@@ -51,4 +51,4 @@ window.THEME = {
  "mapBase": "https://cr8on1.github.io/surf-map/",
  "share": "https://cr8on1.github.io/vindas-surf-guide/"
 };
-// vss-392a75f2e8
+// vss-85a142e324

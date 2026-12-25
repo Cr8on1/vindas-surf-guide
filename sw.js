@@ -1,4 +1,4 @@
-const V = 'vss-392a75f2e8';
+const V = 'vss-85a142e324';
 const DATA = ['https://vindas-promo.pages.dev/', 'https://cr8on1.github.io/surf-map/']; // the promo and swell-map addresses when they live on other sites
 const SHELL = ['./', 'index.html', 'app.js', 'theme.js', 'theme.css', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'logo.png', 'share-qr.svg', 'fonts/dm-sans-400.woff2', 'fonts/dm-sans-700.woff2', 'fonts/fraunces-400i.woff2', 'fonts/fraunces-600i.woff2'];
 // Install only a complete, matching set: each file is asked for by version, and the page, app and theme must carry this
