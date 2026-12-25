@@ -42,5 +42,12 @@ window.THEME = {
   "repo": "vindas-promo",
   "file": "promo.json"
  },
+ "gh": {
+  "owner": "Cr8on1",
+  "repo": "vindas-promo",
+  "file": "promo.json"
+ },
+ "promoUrl": "https://vindas-promo.pages.dev/promo.json",
+ "mapBase": "https://cr8on1.github.io/surf-map/",
  "admin": true
 };
